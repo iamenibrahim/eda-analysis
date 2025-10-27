@@ -1,0 +1,72 @@
+Ames Housing EDA and Statistical Analysis
+Author: Iamen Ibrahim
+Language: Python (Pandas, Matplotlib, Seaborn, SciPy, Statsmodels)
+
+Overview
+This project performs an exploratory data analysis (EDA) on the Ames Housing Dataset, a dataset of residential property sales in Ames, Iowa.
+The analysis examines how property attributes such as living area, year built, and neighborhood influence the sale price.
+The workflow includes data cleaning, correlation analysis, visualization, and statistical testing to identify significant patterns and predictors of housing prices.
+
+Goals
+
+Clean and standardize dataset column names
+
+Visualize distributions and correlations between variables
+
+Identify the strongest predictors of SalePrice
+
+Perform ANOVA and Tukey HSD tests to assess neighborhood price differences
+
+Provide reproducible, data-driven insights for housing analysis
+
+Key Features
+
+Column Standardization: Automatically handles inconsistent column naming
+
+Descriptive Statistics: Computes central tendency and dispersion metrics
+
+Visualization: Produces correlation heatmaps, histograms, boxplots, and scatterplots
+
+Statistical Analysis: Runs ANOVA and post-hoc Tukey HSD tests using SciPy and Statsmodels
+
+Robust Handling: Manages missing data and nonstandard column names gracefully
+
+Repository Structure
+main_eda.py Main analysis script
+figures/ Folder for saved plots (optional)
+data/ Folder for dataset (optional)
+README.md Project documentation
+requirements.txt Dependency list
+
+Usage
+
+Clone the repository
+git clone https://github.com/
+<your-username>/ames-housing-eda.git
+cd ames-housing-eda
+
+Install dependencies
+pip install -r requirements.txt
+
+Run the script
+python main_eda.py
+
+Example Outputs
+
+Correlation heatmap showing feature relationships
+
+Boxplot of SalePrice by Neighborhood
+
+Scatterplot of GrLivArea vs. SalePrice
+
+Statistical Tests
+
+One-way ANOVA for price variation across neighborhoods
+
+Tukey HSD post-hoc comparison for pairwise neighborhood differences
+
+Tech Stack
+Python 3.9+
+Pandas and NumPy for data manipulation
+Matplotlib and Seaborn for visualizations
+SciPy and Statsmodels for statistical analysis
